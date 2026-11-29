@@ -65,15 +65,29 @@ Rf = 15K *2=30KΩ
 
   **CIRCUIT DIAGRAM**
 
+  **WEIN BRIDGE OSCILLATOR:**
+  <img width="1600" height="1521" alt="WhatsApp Image 2026-11-29 at 4 33 47 PM" src="https://github.com/user-attachments/assets/fef7ec69-2c43-4a9c-8b71-36aaf6495a7f" />
+
+  **RC PHASE SHIFT OSCILLATOR :**
+  <img width="1259" height="1429" alt="WhatsApp Image 2026-11-29 at 4 33 48 PM" src="https://github.com/user-attachments/assets/eef443f1-5806-4c23-a0bc-db6b2b47cf39" />
+
+
+
 
   **MODEL GRAPH:**
+  **WEIN BRIDGE OSCILLATOR:**
+  <img width="1600" height="963" alt="WhatsApp Image 2026-11-29 at 4 33 47 PM (1)" src="https://github.com/user-attachments/assets/5c741a75-4060-4e09-b6f4-0a2031071626" />
+
+  **RC PHASE SHIFT OSCILLATOR:**
+  <img width="1599" height="1029" alt="WhatsApp Image 2026-11-29 at 4 33 48 PM (1)" src="https://github.com/user-attachments/assets/0ce9d4e2-84e9-4193-b17b-8e87312bbaf2" />
+
+
 
 
   **TABULATION:**
+  <img width="1600" height="756" alt="WhatsApp Image 2026-11-29 at 4 33 49 PM" src="https://github.com/user-attachments/assets/c165d1ba-d82d-45a7-9f8f-f3bfe2a0f9ee" />
+
  
-
-
-
 
 **RESULT:**
 Thus a RC Phase Shift and Wien Bridge oscillators designed and tested using op-amp IC 741.
