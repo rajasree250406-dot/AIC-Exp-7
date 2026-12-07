@@ -82,6 +82,10 @@ Rf = 15K *2=30KΩ
   <img width="1599" height="1029" alt="WhatsApp Image 2026-11-29 at 4 33 48 PM (1)" src="https://github.com/user-attachments/assets/0ce9d4e2-84e9-4193-b17b-8e87312bbaf2" />
 
 
+**GRAPH**
+
+<img width="1163" height="1600" alt="WhatsApp Image 2026-12-07 at 7 21 40 PM" src="https://github.com/user-attachments/assets/1b9af85d-9284-4212-a6e4-68a0abc58fc2" />
+
 
 
   **TABULATION:**
